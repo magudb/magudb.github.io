@@ -9,25 +9,25 @@ category: "Curated Insights"
 keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, open-source developer tools"
 ---
 
-## My favorites {#favorites}
+## My favorites<a name="favorites"></a>
 
 
 
-## Agile, Leadership and Product {#agile}
+## Agile, Leadership and Product<a name="agile"></a>
 
 
 
-## Architecture & Software Development Practices {#development}
+## Architecture & Software Development Practices<a name="development"></a>
 
 
 
-## AI, LLMs & Machine Learning {#ai}
+## AI, LLMs & Machine Learning<a name="ai"></a>
 
 
 
-## DevOps, Observability & Security {#devops}
+## DevOps, Observability & Security<a name="devops"></a>
 
 
 
-## Developer Tools & Open Source {#tools}
+## Developer Tools & Open Source<a name="tools"></a>
 
