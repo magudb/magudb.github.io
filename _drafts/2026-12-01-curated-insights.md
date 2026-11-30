@@ -25,6 +25,8 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Most AI rollouts hand out licenses, then wonder why results are so uneven. This five-stage model argues you must let chaos run, find what works, and codify it before scaling. Worth reading before your next mandate.](https://stackoverflow.blog/2026/11/19/chaos-then-control/){:target="_blank"}
 - [Engineers aren't prompt operators. Trindade's story about refusing to build a system that wakes him up every night shows why owning the quality bar matters more now that AI makes shipping easy.](https://franciscotrindade.me/blog/engineering-still-matters/?utm_source=substack&utm_medium=email){:target="_blank"}
 - [Will Larson argues that when code and designs are nearly free, you should build a working prototype first and reconcile with other teams afterward. Rework is cheap now; late alignment is the real cost.](https://lethain.com/explorer-pattern/){:target="_blank"}
+- [Before you pick a side in an engineering argument, work out what each person is protecting. Ponomarev's sequence for finding the real conflict is a good one, and it starts with asking "why?" instead of challenging an estimate.](https://thrivinginengineering.substack.com/p/conflict-resolution-for-engineering-managers){:target="_blank"}
+- [Kevin Goldsmith explains how to redesign team structure from a blank whiteboard instead of shuffling existing boxes, and how to spot "junk drawer teams" and organizational drift before agentic development exposes them.](https://kevingoldsmith.substack.com/p/work-first-names-last){:target="_blank"}
 
 
 
@@ -34,6 +36,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Every architecture decision holds in some contexts and breaks in others. Worth a read if your team's ADRs record what you chose but not the conditions where it applies.](https://www.oreilly.com/radar/when-architecture-decisions-actually-apply/){:target="_blank"}
 - [Nudeps lets you keep npm install and bare imports like "vue" in the browser, vendoring dependencies without a bundler and never touching your own code. Worth a look if build tooling fatigue is real.](https://lea.verou.me/blog/2026/nudeps/){:target="_blank"}
 - [The State of HTML survey is a good excuse to see what browsers can do natively now. With frameworks consolidating and AI code happily skipping them, it's worth knowing the platform basics.](https://2026.stateofhtml.com/en-US/){:target="_blank"}
+- [With LLMs writing more of our code, your real job becomes judgment and comprehension. Schuster makes the case for designing for understandability with contracts, invariants, and modularity — worth sharing with your team.](https://jschuster.org/blog/2026/11/19/design-for-understandability/){:target="_blank"}
 
 
 
@@ -54,6 +57,8 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Spotify digs into when offline evals alone are enough to ship an ML change, and when you still need an online A/B test. Handy if you're tired of slow experiment cycles.](https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone){:target="_blank"}
 - [Salesforce found that stuffing agents with more data wasn't the fix. They prejoined customer context into a data graph and got lookups under 200ms. Worth a read if your agents keep rebuilding relationships at query time.](https://engineering.salesforce.com/5-lessons-in-ai-context-engineering-why-more-context-is-not-better/){:target="_blank"}
 - [Tests, scans and AI judges tell you what they found, never that they found everything. Formal verification with Lean and AI proofs is a promising answer to the slop problem in generated code.](https://latent.space/p/formal-verification/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv&_bhlid=4fb6969a22c26f6a75b922d2d183cfd9083605a4){:target="_blank"}
+- [A Go-based coding harness tuned for open models, with one window to hand off work across projects. It claims #1 on DeepSWE at the lowest cost per solved issue, so it's worth benchmarking against your own stack.](https://github.com/Agent-Field/CodeAF){:target="_blank"}
+- [Agents have to discover capabilities and plan their own sequence of calls, and a callable endpoint doesn't make that easy. A practical look at how MCP tool schemas close the gap, with Canva and Stripe as examples.](https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans/){:target="_blank"}
 
 
 
