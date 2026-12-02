@@ -37,6 +37,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Nudeps lets you keep npm install and bare imports like "vue" in the browser, vendoring dependencies without a bundler and never touching your own code. Worth a look if build tooling fatigue is real.](https://lea.verou.me/blog/2026/nudeps/){:target="_blank"}
 - [The State of HTML survey is a good excuse to see what browsers can do natively now. With frameworks consolidating and AI code happily skipping them, it's worth knowing the platform basics.](https://2026.stateofhtml.com/en-US/){:target="_blank"}
 - [With LLMs writing more of our code, your real job becomes judgment and comprehension. Schuster makes the case for designing for understandability with contracts, invariants, and modularity — worth sharing with your team.](https://jschuster.org/blog/2026/11/19/design-for-understandability/){:target="_blank"}
+- [A fresh take on data engineering: build representations that make business reality visible, not just move records around. Seven technology-agnostic principles, plus agent skills and a Microsoft Fabric framework.](https://principlesofdataengineering.org/?utm_campaign=Data_Elixir&utm_source=Data_Elixir_599){:target="_blank"}
 
 
 
@@ -59,6 +60,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Tests, scans and AI judges tell you what they found, never that they found everything. Formal verification with Lean and AI proofs is a promising answer to the slop problem in generated code.](https://latent.space/p/formal-verification/?utm_source=latent.space&utm_medium=ainews&utm_campaign=lsbeehiiv&_bhlid=4fb6969a22c26f6a75b922d2d183cfd9083605a4){:target="_blank"}
 - [A Go-based coding harness tuned for open models, with one window to hand off work across projects. It claims #1 on DeepSWE at the lowest cost per solved issue, so it's worth benchmarking against your own stack.](https://github.com/Agent-Field/CodeAF){:target="_blank"}
 - [Agents have to discover capabilities and plan their own sequence of calls, and a callable endpoint doesn't make that easy. A practical look at how MCP tool schemas close the gap, with Canva and Stripe as examples.](https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans/){:target="_blank"}
+- [Mercor's new benchmark drops agents into 4–18 hour engineering projects like GPU kernels and aircraft design, scored continuously. Best model hits only 54.6%, a sobering reality check on long-horizon agents.](https://www.mercor.com/blog/introducing-owe-bench/?utm_source=dataelixir&utm_medium=newsletter&utm_campaign=apex&utm_term=primary&utm_content=12_1){:target="_blank"}
 
 
 
