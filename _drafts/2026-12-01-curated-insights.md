@@ -63,6 +63,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [A Go-based coding harness tuned for open models, with one window to hand off work across projects. It claims #1 on DeepSWE at the lowest cost per solved issue, so it's worth benchmarking against your own stack.](https://github.com/Agent-Field/CodeAF){:target="_blank"}
 - [Agents have to discover capabilities and plan their own sequence of calls, and a callable endpoint doesn't make that easy. A practical look at how MCP tool schemas close the gap, with Canva and Stripe as examples.](https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans/){:target="_blank"}
 - [Mercor's new benchmark drops agents into 4–18 hour engineering projects like GPU kernels and aircraft design, scored continuously. Best model hits only 54.6%, a sobering reality check on long-horizon agents.](https://www.mercor.com/blog/introducing-owe-bench/?utm_source=dataelixir&utm_medium=newsletter&utm_campaign=apex&utm_term=primary&utm_content=12_1){:target="_blank"}
+- [A practical take on building a team "second brain": a shared repo that gives Claude real context, tying goals to bets so you lead instead of becoming the bottleneck.](https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context){:target="_blank"}
 
 
 
