@@ -28,6 +28,8 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Before you pick a side in an engineering argument, work out what each person is protecting. Ponomarev's sequence for finding the real conflict is a good one, and it starts with asking "why?" instead of challenging an estimate.](https://thrivinginengineering.substack.com/p/conflict-resolution-for-engineering-managers){:target="_blank"}
 - [Kevin Goldsmith explains how to redesign team structure from a blank whiteboard instead of shuffling existing boxes, and how to spot "junk drawer teams" and organizational drift before agentic development exposes them.](https://kevingoldsmith.substack.com/p/work-first-names-last){:target="_blank"}
 - [Doximity distilled feedback from ~20 engineering leads into AI principles: humans own the outcomes, don't ship slop, and review your own work first. Worth stealing for your team's own AI guidelines.](https://technology.doximity.com/articles/our-principles-for-building-with-ai){:target="_blank"}
+- [Wearing too many hats? Cate's case for doing some things merely adequately is a great antidote to overwhelm. Define "good enough" without piling debt onto future you.](https://cate.blog/2026/11/24/in-defence-of-adequacy/){:target="_blank"}
+- [Shipping faster with AI won't save you if you're building the wrong thing. Marty Cagan on empowered teams, evidence-driven decisions, and why your solution must beat the alternatives.](https://www.thoughtworks.com/insights/articles/building-what-matters-with-marty-cagan){:target="_blank"}
 
 
 
@@ -67,6 +69,9 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [A practical take on building a team "second brain": a shared repo that gives Claude real context, tying goals to bets so you lead instead of becoming the bottleneck.](https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context){:target="_blank"}
 - [FORTRAN promised to virtually eliminate coding and debugging back in 1954. Read this for a grounded take on agents, and why deciding what software should do remains our job.](https://hrih.si/articles/the-compiler-was-supposed-to-end-programming/?utm_source=brevo&utm_medium=email&utm_campaign=Level%20Up%20-%20Issue%20380){:target="_blank"}
 - [Your agents will happily act on proposals your team already rejected. Salesforce shares a Git-based fix, including where their first design failed, plus a 20-minute starter.](https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/){:target="_blank"}
+- [Obie Fernandez rewrites XP's twenty-nine rules for coding agents. If your team is drowning in unread AI plans or vibe coding, borrow these to keep control.](https://impatientprogramming.org/){:target="_blank"}
+- [Stop fixing your agent's mistakes one at a time. Turn each into a lint rule, test or CI check, and your codebase gets stronger with every slip.](https://exponentialengineering.dev/){:target="_blank"}
+- [AI amplifies whatever your team already is, so fix your bottleneck first. A practical, incremental path: measure, improve in tiny steps, and use AI to build safety nets.](https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/refactoring_the_engine_an_incremental_path_to_AI_assisted_delivery){:target="_blank"}
 
 
 
