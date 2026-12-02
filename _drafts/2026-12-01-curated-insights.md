@@ -65,6 +65,8 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Agents have to discover capabilities and plan their own sequence of calls, and a callable endpoint doesn't make that easy. A practical look at how MCP tool schemas close the gap, with Canva and Stripe as examples.](https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans/){:target="_blank"}
 - [Mercor's new benchmark drops agents into 4–18 hour engineering projects like GPU kernels and aircraft design, scored continuously. Best model hits only 54.6%, a sobering reality check on long-horizon agents.](https://www.mercor.com/blog/introducing-owe-bench/?utm_source=dataelixir&utm_medium=newsletter&utm_campaign=apex&utm_term=primary&utm_content=12_1){:target="_blank"}
 - [A practical take on building a team "second brain": a shared repo that gives Claude real context, tying goals to bets so you lead instead of becoming the bottleneck.](https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context){:target="_blank"}
+- [FORTRAN promised to virtually eliminate coding and debugging back in 1954. Read this for a grounded take on agents, and why deciding what software should do remains our job.](https://hrih.si/articles/the-compiler-was-supposed-to-end-programming/?utm_source=brevo&utm_medium=email&utm_campaign=Level%20Up%20-%20Issue%20380){:target="_blank"}
+- [Your agents will happily act on proposals your team already rejected. Salesforce shares a Git-based fix, including where their first design failed, plus a 20-minute starter.](https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/){:target="_blank"}
 
 
 
