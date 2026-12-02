@@ -27,6 +27,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Will Larson argues that when code and designs are nearly free, you should build a working prototype first and reconcile with other teams afterward. Rework is cheap now; late alignment is the real cost.](https://lethain.com/explorer-pattern/){:target="_blank"}
 - [Before you pick a side in an engineering argument, work out what each person is protecting. Ponomarev's sequence for finding the real conflict is a good one, and it starts with asking "why?" instead of challenging an estimate.](https://thrivinginengineering.substack.com/p/conflict-resolution-for-engineering-managers){:target="_blank"}
 - [Kevin Goldsmith explains how to redesign team structure from a blank whiteboard instead of shuffling existing boxes, and how to spot "junk drawer teams" and organizational drift before agentic development exposes them.](https://kevingoldsmith.substack.com/p/work-first-names-last){:target="_blank"}
+- [Doximity distilled feedback from ~20 engineering leads into AI principles: humans own the outcomes, don't ship slop, and review your own work first. Worth stealing for your team's own AI guidelines.](https://technology.doximity.com/articles/our-principles-for-building-with-ai){:target="_blank"}
 
 
 
@@ -38,6 +39,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [The State of HTML survey is a good excuse to see what browsers can do natively now. With frameworks consolidating and AI code happily skipping them, it's worth knowing the platform basics.](https://2026.stateofhtml.com/en-US/){:target="_blank"}
 - [With LLMs writing more of our code, your real job becomes judgment and comprehension. Schuster makes the case for designing for understandability with contracts, invariants, and modularity — worth sharing with your team.](https://jschuster.org/blog/2026/11/19/design-for-understandability/){:target="_blank"}
 - [A fresh take on data engineering: build representations that make business reality visible, not just move records around. Seven technology-agnostic principles, plus agent skills and a Microsoft Fabric framework.](https://principlesofdataengineering.org/?utm_campaign=Data_Elixir&utm_source=Data_Elixir_599){:target="_blank"}
+- [Laravel's ergonomics (routing, queues, auth, Inertia) rebuilt on Rust with compile-time-checked queries. Worth a look if you love Laravel but want Rust's guarantees. Curious how it holds up in production.](https://laravel.com/rust){:target="_blank"}
 
 
 
