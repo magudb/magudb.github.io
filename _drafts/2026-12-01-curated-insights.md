@@ -40,6 +40,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [With LLMs writing more of our code, your real job becomes judgment and comprehension. Schuster makes the case for designing for understandability with contracts, invariants, and modularity — worth sharing with your team.](https://jschuster.org/blog/2026/11/19/design-for-understandability/){:target="_blank"}
 - [A fresh take on data engineering: build representations that make business reality visible, not just move records around. Seven technology-agnostic principles, plus agent skills and a Microsoft Fabric framework.](https://principlesofdataengineering.org/?utm_campaign=Data_Elixir&utm_source=Data_Elixir_599){:target="_blank"}
 - [Laravel's ergonomics (routing, queues, auth, Inertia) rebuilt on Rust with compile-time-checked queries. Worth a look if you love Laravel but want Rust's guarantees. Curious how it holds up in production.](https://laravel.com/rust){:target="_blank"}
+- [Real-world Core Web Vitals lessons from trivago, starting with doing less on the page. Their INP spike after disabling an old optimization shows why you keep measuring.](https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page){:target="_blank"}
 
 
 
