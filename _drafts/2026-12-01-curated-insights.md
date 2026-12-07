@@ -73,6 +73,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Obie Fernandez rewrites XP's twenty-nine rules for coding agents. If your team is drowning in unread AI plans or vibe coding, borrow these to keep control.](https://impatientprogramming.org/){:target="_blank"}
 - [Stop fixing your agent's mistakes one at a time. Turn each into a lint rule, test or CI check, and your codebase gets stronger with every slip.](https://exponentialengineering.dev/){:target="_blank"}
 - [AI amplifies whatever your team already is, so fix your bottleneck first. A practical, incremental path: measure, improve in tiny steps, and use AI to build safety nets.](https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/refactoring_the_engine_an_incremental_path_to_AI_assisted_delivery){:target="_blank"}
+- [Same LLM, four very different agents. Maarten digs into the source of Pi, OpenCode, Hermes and OpenClaw with clear visuals. Worth reading before you pick a harness or build your own.](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses){:target="_blank"}
 
 
 
@@ -86,6 +87,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [A Claude Code plugin with 84 security skills and 15 slash commands built from 681 disclosed HackerOne reports. Worth a look for AppSec work, but only run it against systems you're authorized to test.](https://github.com/elementalsouls/Claude-BugHunter){:target="_blank"}
 - [Arcane is a Docker management UI you can stand up with one Compose file. I like the socket-proxy and remote-agent options, since handing any tool the raw Docker socket deserves a second thought.](https://getarcane.app/docs/get-started/installation){:target="_blank"}
 - [Reviewing 100,000 AI outputs a day isn't oversight, it's rubber-stamping. Thoughtworks lays out a practical playbook: OWASP agentic risks, MITRE ATLAS, continuous threat modeling, and AI-assisted defenses.](https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems){:target="_blank"}
+- [Finally an SSH post that skips the basics: multiplexing, jump hosts, live forwardings and certificates, plus the honest pitfalls each one brings. Worth checking your own ~/.ssh/config against.](https://hofstede.it/ssh-tricks-that-actually-make-life-easier-and-the-ways-they-bite-back/){:target="_blank"}
 
 
 
