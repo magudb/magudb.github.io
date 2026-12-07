@@ -43,6 +43,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [A fresh take on data engineering: build representations that make business reality visible, not just move records around. Seven technology-agnostic principles, plus agent skills and a Microsoft Fabric framework.](https://principlesofdataengineering.org/?utm_campaign=Data_Elixir&utm_source=Data_Elixir_599){:target="_blank"}
 - [Laravel's ergonomics (routing, queues, auth, Inertia) rebuilt on Rust with compile-time-checked queries. Worth a look if you love Laravel but want Rust's guarantees. Curious how it holds up in production.](https://laravel.com/rust){:target="_blank"}
 - [Real-world Core Web Vitals lessons from trivago, starting with doing less on the page. Their INP spike after disabling an old optimization shows why you keep measuring.](https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page){:target="_blank"}
+- [An eye-opening tour of what browsers can do now, from WebGPU and HTML-in-Canvas to in-browser AI and WebAssembly 3.0, with support tables. It's a good reason to rethink what needs a native app.](https://github.com/luruke/browser-2027){:target="_blank"}
 
 
 
@@ -84,6 +85,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [An open-source attempt to turn an AI governance policy into tested, deployed safety controls with an audit trail. It's early and ambitious, but the traceability idea is worth watching if compliance lands on your desk.](https://asago.ai/#mission){:target="_blank"}
 - [A Claude Code plugin with 84 security skills and 15 slash commands built from 681 disclosed HackerOne reports. Worth a look for AppSec work, but only run it against systems you're authorized to test.](https://github.com/elementalsouls/Claude-BugHunter){:target="_blank"}
 - [Arcane is a Docker management UI you can stand up with one Compose file. I like the socket-proxy and remote-agent options, since handing any tool the raw Docker socket deserves a second thought.](https://getarcane.app/docs/get-started/installation){:target="_blank"}
+- [Reviewing 100,000 AI outputs a day isn't oversight, it's rubber-stamping. Thoughtworks lays out a practical playbook: OWASP agentic risks, MITRE ATLAS, continuous threat modeling, and AI-assisted defenses.](https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems){:target="_blank"}
 
 
 
