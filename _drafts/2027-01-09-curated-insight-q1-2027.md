@@ -9,6 +9,7 @@ keywords: ""
 <!-- markdownlint-disable MD033 MD020 MD025-->
 # My favorites<a name="favorites"></a>
 - [A well-organized reading list covering architecture patterns, trade-offs, and evolutionary design, with Richards and Ford's new antipatterns book up top. Handy if you're building a team's architecture bookshelf.](https://www.workingsoftware.dev/the-ultimate-list-of-software-architecture-books/?utm_source=brevo&utm_medium=email&utm_campaign=Level%20Up%20-%20Issue%20382){:target="_blank"}
+- [Drew DeVault scrutinizes Rex, a new closed-source terminal from Hashimoto's Superlogical, and the investors behind it. Useful food for thought on who funds the tools you adopt.](https://drewdevault.com/blog/A-weird-little-terminal/){:target="_blank"}
 
 ## Agile, Leadership and Product<a name="agile"></a>
 
