@@ -1,12 +1,10 @@
 ---
 layout: post
-title: "Q4 2026 Tech Links: AI Agents & Engineering Leadership"
-description: "Explore Q4 2026 tech links on AI agents, local LLMs, engineering leadership, code reviews, DevOps, and open-source developer tools, curated by Magnus Udbjørg."
-date: 2026-10-05
-permalink: /2026/10/q4-2026-tech-links
+title: "December 2026 Tech Links: AI Code Review, Agent Harnesses, and Engineering Judgment"
+description: "A curated December batch on AI code review and agent harnesses, leading teams when building gets cheap, architecture and the modern web platform, AI security and governance, plus open-source developer tools worth a look."
 comments: false
 category: "Curated Insights"
-keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, open-source developer tools"
+keywords: "AI agents, agent harness, AI code review, spec-driven development, context engineering, engineering leadership, AI product management, software architecture, web platform, web performance, AI security, AI governance, DevOps, observability, open-source developer tools"
 ---
 
 ## My favorites<a name="favorites"></a>
@@ -35,7 +33,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 
 ## Architecture & Software Development Practices<a name="development"></a>
 - [Eventual consistency is easy to accept and hard to verify. This one uses a restaurant floor-manager analogy to show why you need reconciliation, clear data ownership, and a concrete deadline for what 'eventually' means.](https://devblog.kogan.com/blog/eventually-consistent-how-do-we-know-the-systems-eventually-agree){:target="_blank"}
-- [You and I don't need the same interfaces. We need the same interface behaviors - A TypeScript library of 50+ headless UI behaviors (focus, keyboard nav, popups, ARIA) that you or your agent compose into components, with ready-made versions for React, Vue, Svelte and Solid. Worth a look if accessibil](https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk){:target="_blank"}
+- [A TypeScript library of 50+ headless UI behaviors (focus, keyboard nav, popups, ARIA) that you or your agent compose into components, with ready-made versions for React, Vue, Svelte and Solid. Worth a look if accessibility keeps slipping through the cracks of your design system.](https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk){:target="_blank"}
 - [Every architecture decision holds in some contexts and breaks in others. Worth a read if your team's ADRs record what you chose but not the conditions where it applies.](https://www.oreilly.com/radar/when-architecture-decisions-actually-apply/){:target="_blank"}
 - [Nudeps lets you keep npm install and bare imports like "vue" in the browser, vendoring dependencies without a bundler and never touching your own code. Worth a look if build tooling fatigue is real.](https://lea.verou.me/blog/2026/nudeps/){:target="_blank"}
 - [The State of HTML survey is a good excuse to see what browsers can do natively now. With frameworks consolidating and AI code happily skipping them, it's worth knowing the platform basics.](https://2026.stateofhtml.com/en-US/){:target="_blank"}
@@ -49,9 +47,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 
 
 ## AI, LLMs & Machine Learning<a name="ai"></a>
-- [NVIDIA's open-source context layer that gives agents certified business definitions, lineage and provenance before they write SQL. Worth a look if wrong numbers are blocking your agentic analytics.](https://github.com/NVIDIA/auto-ontology){:target="_blank"}
 - [Atlassian swapped a slow 20B reasoning model for a fine-tuned 4B one on content moderation, cutting latency 53%. A solid look at synthetic data, adversarial evals, and when prompt engineering stops being enough.](https://www.atlassian.com/blog/how-we-build/teaching-a-4b-model-to-think-like-a-policy-expert){:target="_blank"}
-- [Cloudflare open-sourced the skill that seeded their vulnerability-discovery harness. It splits a security audit into isolated agents that hunt, then independently verify findings. Worth stealing for the verifier-tries-to-disprove pattern alone.](https://github.com/cloudflare/security-audit-skill){:target="_blank"}
 - [GitHub's Spec Kit walks you through spec-driven development with coding agents: constitution, specify, plan, tasks, implement. Worth a read if you're tired of vibe-coding drift and want agents working from a real spec.](https://github.github.io/spec-kit/quickstart.html){:target="_blank"}
 - [Legora's CTO on building LLM agents for lawyers when you can't inspect the data they work on. Useful if you're shipping AI into regulated, confidential domains and need to evaluate quality blind.](https://www.youtube.com/watch?v=bJBEFzlKPoQ){:target="_blank"}
 - [Chrome's team tested frontier coding agents and found they pass only ~50% of web best-practice checks unguided, ~90% with Modern Web Guidance. Worth skimming before trusting AI-generated frontend code.](https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev){:target="_blank"}
@@ -80,7 +76,6 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 
 ## DevOps, Observability & Security<a name="devops"></a>
 - [A Prometheus-compatible time series database that ships as a single small binary with no dependencies. Worth a look if your Prometheus storage costs or query speed are starting to hurt at scale.](https://github.com/VictoriaMetrics/VictoriaMetrics){:target="_blank"}
-- [A solid primer on the gap between watching a CI/CD dashboard and understanding why builds slow down or fail. Useful framework for choosing observability tooling if your pipelines have outgrown simple monitoring.](https://blog.jetbrains.com/teamcity/2026/10/cicd-pipeline-observability-tools/){:target="_blank"}
 - [McDonald's security team learned that more detections just meant more overhead. Their fix: formal intake, metrics, and a detection lifecycle. A solid read if your security backlog runs on email and chat.](https://medium.com/mcdonalds-technical-blog/beyond-detection-engineering-building-security-engineering-at-scale-360451a03222){:target="_blank"}
 - [A BPF platform where Linux targets only run operator-signed BPF, every change is measured into the TPM, and micropatches ship from OCI registries. Worth a look if kernel live patching feels too slow.](https://shirudo.dev/){:target="_blank"}
 - [Troy Hunt shares what hundreds of emails with breached companies taught him about disclosure. Read it before you need a security contact page and an incident response plan, not after.](https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/){:target="_blank"}
