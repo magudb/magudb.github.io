@@ -24,3 +24,4 @@ keywords: ""
 
 ## Tools and things from Github <a name="tools"></a>
 - [GTKX lets you build native GTK/Adwaita Linux apps with React and TypeScript, plus Vite, Vitest and Storybook. Worth a look if you miss web-style DX on the desktop.](https://gtkx.dev/blog/gtkx-2-0){:target="_blank"}
+- [GPUI is the Rust GPU-rendered UI framework behind Zed, with a React-and-Tailwind feel and no virtual DOM. Worth a look if you're weighing native Rust over Electron for fast desktop apps.](https://gpui.rs/){:target="_blank"}
