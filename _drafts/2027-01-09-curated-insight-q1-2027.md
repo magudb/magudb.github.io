@@ -15,6 +15,7 @@ keywords: ""
 
 ## Architecture, Development & Software development practices <a name="development"></a>
 - [Callstack and Margelo's NitroUI runs React directly on the UI thread and renders native UIKit and Android views synchronously. Worth a look if you've hit React Native's cross-thread friction with gestures or inputs.](https://www.callstack.com/blog/nitroui-puts-react-on-the-ui-thread){:target="_blank"}
+- [Performance is evidence of mastery, not a feature. Drawing on 100+ Microsoft engagements, Alex Russell argues for simpler systems your team can truly understand, over frameworkism. Worth reading before your next architecture decision.](https://infrequently.org/2026/12/contemporary-web-architecture-guidance/){:target="_blank"}
 
 ## AI, LLM & Machine Learning<a name="ai"></a>
 - [Qwen4-35B-A3B is an Apache-2.0 multimodal MoE with 1M context and only ~3.8B active parameters. Day-0 support in llama.cpp, vLLM and MLX makes on-device runs worth testing.](https://huggingface.co/blog/qwen4){:target="_blank"}
@@ -25,3 +26,4 @@ keywords: ""
 ## Tools and things from Github <a name="tools"></a>
 - [GTKX lets you build native GTK/Adwaita Linux apps with React and TypeScript, plus Vite, Vitest and Storybook. Worth a look if you miss web-style DX on the desktop.](https://gtkx.dev/blog/gtkx-2-0){:target="_blank"}
 - [GPUI is the Rust GPU-rendered UI framework behind Zed, with a React-and-Tailwind feel and no virtual DOM. Worth a look if you're weighing native Rust over Electron for fast desktop apps.](https://gpui.rs/){:target="_blank"}
+- [From the Zed team: a forge that stores agent conversations alongside code, so 'agent blame' takes you past git blame to the why. Worth a look if agents ship your code.](https://delta.dev/){:target="_blank"}
