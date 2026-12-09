@@ -16,7 +16,10 @@ keywords: ""
 - [Callstack and Margelo's NitroUI runs React directly on the UI thread and renders native UIKit and Android views synchronously. Worth a look if you've hit React Native's cross-thread friction with gestures or inputs.](https://www.callstack.com/blog/nitroui-puts-react-on-the-ui-thread){:target="_blank"}
 
 ## AI, LLM & Machine Learning<a name="ai"></a>
+- [Qwen4-35B-A3B is an Apache-2.0 multimodal MoE with 1M context and only ~3.8B active parameters. Day-0 support in llama.cpp, vLLM and MLX makes on-device runs worth testing.](https://huggingface.co/blog/qwen4){:target="_blank"}
 
 ## DevOps, Observability & Security<a name="devops"></a>
+- [Operation ShadowCloud ran C2 through public GitHub repos for two years, and the commit history became the operators' own task list. A good reminder that your trusted SaaS domains are an attack surface too.](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html){:target="_blank"}
 
 ## Tools and things from Github <a name="tools"></a>
+- [GTKX lets you build native GTK/Adwaita Linux apps with React and TypeScript, plus Vite, Vitest and Storybook. Worth a look if you miss web-style DX on the desktop.](https://gtkx.dev/blog/gtkx-2-0){:target="_blank"}
