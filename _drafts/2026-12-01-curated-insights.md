@@ -44,6 +44,7 @@ keywords: "AI agents, local LLMs, engineering leadership, code reviews, DevOps, 
 - [Laravel's ergonomics (routing, queues, auth, Inertia) rebuilt on Rust with compile-time-checked queries. Worth a look if you love Laravel but want Rust's guarantees. Curious how it holds up in production.](https://laravel.com/rust){:target="_blank"}
 - [Real-world Core Web Vitals lessons from trivago, starting with doing less on the page. Their INP spike after disabling an old optimization shows why you keep measuring.](https://tech.trivago.com/post/2026-11-30-web-performance-journey-part-1-doing-less-on-the-page){:target="_blank"}
 - [An eye-opening tour of what browsers can do now, from WebGPU and HTML-in-Canvas to in-browser AI and WebAssembly 3.0, with support tables. It's a good reason to rethink what needs a native app.](https://github.com/luruke/browser-2027){:target="_blank"}
+- [React Chaos makes chosen components throw on render, seeded so any failure replays exactly. A cheap way to find out whether your error boundaries actually hold up before users do.](https://github.com/jchiatt/react-chaos){:target="_blank"}
 
 
 
