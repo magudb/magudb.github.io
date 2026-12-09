@@ -11,6 +11,7 @@ keywords: "AI agents, agent harness, AI code review, spec-driven development, co
 - [Flipper Devices is back with an open Linux multi-tool for hardware hackers and tinkerers. Worth a look if you like poking at devices, prototyping, or security testing on the bench.](https://www.kickstarter.com/projects/flipper-devices/flipper-one/?ref=flipper_site&utm_source=flipper_site&utm_medium=referral&utm_campaign=flipper_one_launch){:target="_blank"}
 - [Uber, Pinterest and AT&T are cutting AI costs with open models. Useful roadmap for when to leave frontier APIs, and how to size dedicated GPUs and KV cache.](https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers?utm_source=post-email-title&publication_id=458709&post_id=225360725&utm_campaign=email-post-title&isFreemail=true&r=1kb8np&triedRedirect=true&utm_medium=email){:target="_blank"}
 - [Humans and AI reviewers catch different bugs: together they found 82.1%, versus roughly half for humans and 71.9% for the best agent. Worth reading before you hand review to an agent.](https://rdel.substack.com/p/rdel-165-can-ai-review-agents-take?utm_source=substack&utm_medium=email){:target="_blank"}
+- [Glyph's calm take on the post-quantum panic headlines. If you're asking whether you need to worry, you probably don't. The real prep is keeping your OS and apps patched, so a fast update is a non-event.](https://blog.glyph.im/2026/12/dont-panic.html#fn:1:dont-panic-2026-12){:target="_blank"}
 
 
 
