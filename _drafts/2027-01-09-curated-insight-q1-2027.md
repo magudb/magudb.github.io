@@ -10,8 +10,10 @@ keywords: ""
 # My favorites<a name="favorites"></a>
 - [A well-organized reading list covering architecture patterns, trade-offs, and evolutionary design, with Richards and Ford's new antipatterns book up top. Handy if you're building a team's architecture bookshelf.](https://www.workingsoftware.dev/the-ultimate-list-of-software-architecture-books/?utm_source=brevo&utm_medium=email&utm_campaign=Level%20Up%20-%20Issue%20382){:target="_blank"}
 - [Drew DeVault scrutinizes Rex, a new closed-source terminal from Hashimoto's Superlogical, and the investors behind it. Useful food for thought on who funds the tools you adopt.](https://drewdevault.com/blog/A-weird-little-terminal/){:target="_blank"}
+- [Eighteen months on, Euclid revisits its Vertical AI moat framework. Agents make migrations take days, not months, so switching pain no longer protects you. Essential reading for anyone building or buying vertical software.](https://insights.euclid.vc/p/dude-who-moved-my-moat?utm_source=www.founderweekly.com&utm_medium=newsletter&utm_campaign=founder-weekly-issue-758-december-9-2026&_bhlid=c5affb3a3c15eb1d63e760aaa032c15cc3616f7e){:target="_blank"}
 
 ## Agile, Leadership and Product<a name="agile"></a>
+- [A founder admits how fast AI hype and agent wins and flops swing their sense of self-worth. Useful reframes for staying steady, which matter if you lead a team through this.](https://yewjin.substack.com/p/staying-calm-in-the-age-of-ai){:target="_blank"}
 
 ## Architecture, Development & Software development practices <a name="development"></a>
 - [Callstack and Margelo's NitroUI runs React directly on the UI thread and renders native UIKit and Android views synchronously. Worth a look if you've hit React Native's cross-thread friction with gestures or inputs.](https://www.callstack.com/blog/nitroui-puts-react-on-the-ui-thread){:target="_blank"}
