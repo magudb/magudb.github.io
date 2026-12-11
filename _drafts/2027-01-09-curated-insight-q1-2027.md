@@ -25,6 +25,7 @@ keywords: ""
 ## DevOps, Observability & Security<a name="devops"></a>
 - [Operation ShadowCloud ran C2 through public GitHub repos for two years, and the commit history became the operators' own task list. A good reminder that your trusted SaaS domains are an attack surface too.](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html){:target="_blank"}
 - [Cloudflare open-sourced the security-audit skill they run internally, and it works with any frontier model for roughly $15 to $100 per service. The key idea is to fix the invariant the code relies on, not only the bug.](https://blog.cloudflare.com/new-security-audit-skill/){:target="_blank"}
+- [Lethain lays out how Imprint is planning for a world where security findings keep accelerating. Cheap attackers, shifting defenses, and defenders who hold the context. It's a useful frame if you're setting security strategy now.](https://lethain.com/security-strategy/){:target="_blank"}
 
 ## Tools and things from Github <a name="tools"></a>
 - [GTKX lets you build native GTK/Adwaita Linux apps with React and TypeScript, plus Vite, Vitest and Storybook. Worth a look if you miss web-style DX on the desktop.](https://gtkx.dev/blog/gtkx-2-0){:target="_blank"}
