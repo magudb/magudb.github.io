@@ -14,6 +14,7 @@ keywords: ""
 
 ## Agile, Leadership and Product<a name="agile"></a>
 - [A founder admits how fast AI hype and agent wins and flops swing their sense of self-worth. Useful reframes for staying steady, which matter if you lead a team through this.](https://yewjin.substack.com/p/staying-calm-in-the-age-of-ai){:target="_blank"}
+- [Stuck in circular meetings? Steal these staff engineer phrases, like “What does done look like?”, and learn the move behind each. Only works if you mean it.](https://louisedeason.substack.com/p/seven-phrases-i-stole-from-staff){:target="_blank"}
 
 ## Architecture, Development & Software development practices <a name="development"></a>
 - [Callstack and Margelo's NitroUI runs React directly on the UI thread and renders native UIKit and Android views synchronously. Worth a look if you've hit React Native's cross-thread friction with gestures or inputs.](https://www.callstack.com/blog/nitroui-puts-react-on-the-ui-thread){:target="_blank"}
@@ -22,6 +23,7 @@ keywords: ""
 ## AI, LLM & Machine Learning<a name="ai"></a>
 - [Qwen4-35B-A3B is an Apache-2.0 multimodal MoE with 1M context and only ~3.8B active parameters. Day-0 support in llama.cpp, vLLM and MLX makes on-device runs worth testing.](https://huggingface.co/blog/qwen4){:target="_blank"}
 - [Microsoft bets frontier models need less harness, not more: one bash tool and a tiny prompt. Try it in a container, since there's no sandbox, and rethink your workflows.](https://github.com/microsoft/FreeHand){:target="_blank"}
+- [An honest before-and-after on LLM workflows: agents now draft whole PRs, yet plenty of attempts still get binned. Great for calibrating your own habits and your team's.](https://www.seangoedecke.com/how-i-use-llms-in-2026/?utm_source=brevo&utm_medium=email&utm_campaign=Level%20Up%20-%20Issue%20383){:target="_blank"}
 
 ## DevOps, Observability & Security<a name="devops"></a>
 - [Operation ShadowCloud ran C2 through public GitHub repos for two years, and the commit history became the operators' own task list. A good reminder that your trusted SaaS domains are an attack surface too.](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html){:target="_blank"}
