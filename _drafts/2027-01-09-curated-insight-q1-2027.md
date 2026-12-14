@@ -24,6 +24,8 @@ keywords: ""
 - [Qwen4-35B-A3B is an Apache-2.0 multimodal MoE with 1M context and only ~3.8B active parameters. Day-0 support in llama.cpp, vLLM and MLX makes on-device runs worth testing.](https://huggingface.co/blog/qwen4){:target="_blank"}
 - [Microsoft bets frontier models need less harness, not more: one bash tool and a tiny prompt. Try it in a container, since there's no sandbox, and rethink your workflows.](https://github.com/microsoft/FreeHand){:target="_blank"}
 - [An honest before-and-after on LLM workflows: agents now draft whole PRs, yet plenty of attempts still get binned. Great for calibrating your own habits and your team's.](https://www.seangoedecke.com/how-i-use-llms-in-2026/?utm_source=brevo&utm_medium=email&utm_campaign=Level%20Up%20-%20Issue%20383){:target="_blank"}
+- [Block's self-hostable workspace where humans and AI agents share rooms on a Nostr relay you own. Worth a look if you're wondering what agent-native team collaboration looks like without vendor lock-in.](https://github.com/block/buzz){:target="_blank"}
+- [Open source engine that wires coding agents, source control, CI and review into a YAML-defined workflow with verification loops. Worth a look if you're figuring out how to make agent-written code shippable.](https://github.com/superplanehq/superplane){:target="_blank"}
 
 ## DevOps, Observability & Security<a name="devops"></a>
 - [Operation ShadowCloud ran C2 through public GitHub repos for two years, and the commit history became the operators' own task list. A good reminder that your trusted SaaS domains are an attack surface too.](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html){:target="_blank"}
