@@ -21,6 +21,7 @@ keywords: ""
 
 ## AI, LLM & Machine Learning<a name="ai"></a>
 - [Qwen4-35B-A3B is an Apache-2.0 multimodal MoE with 1M context and only ~3.8B active parameters. Day-0 support in llama.cpp, vLLM and MLX makes on-device runs worth testing.](https://huggingface.co/blog/qwen4){:target="_blank"}
+- [Microsoft bets frontier models need less harness, not more: one bash tool and a tiny prompt. Try it in a container, since there's no sandbox, and rethink your workflows.](https://github.com/microsoft/FreeHand){:target="_blank"}
 
 ## DevOps, Observability & Security<a name="devops"></a>
 - [Operation ShadowCloud ran C2 through public GitHub repos for two years, and the commit history became the operators' own task list. A good reminder that your trusted SaaS domains are an attack surface too.](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html){:target="_blank"}
