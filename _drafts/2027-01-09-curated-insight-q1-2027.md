@@ -40,3 +40,4 @@ keywords: ""
 - [GTKX lets you build native GTK/Adwaita Linux apps with React and TypeScript, plus Vite, Vitest and Storybook. Worth a look if you miss web-style DX on the desktop.](https://gtkx.dev/blog/gtkx-2-0){:target="_blank"}
 - [GPUI is the Rust GPU-rendered UI framework behind Zed, with a React-and-Tailwind feel and no virtual DOM. Worth a look if you're weighing native Rust over Electron for fast desktop apps.](https://gpui.rs/){:target="_blank"}
 - [From the Zed team: a forge that stores agent conversations alongside code, so 'agent blame' takes you past git blame to the why. Worth a look if agents ship your code.](https://delta.dev/){:target="_blank"}
+- [A library of 167 animated React components for Tailwind v4 and Motion that you install via shadcn registry URLs. It also publishes llms.txt, so your coding agent can pick and install components itself.](https://github.com/codse/animata){:target="_blank"}
