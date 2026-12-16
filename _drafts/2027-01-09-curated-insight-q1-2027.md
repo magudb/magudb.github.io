@@ -24,6 +24,7 @@ keywords: ""
 - [Performance is evidence of mastery, not a feature. Drawing on 100+ Microsoft engagements, Alex Russell argues for simpler systems your team can truly understand, over frameworkism. Worth reading before your next architecture decision.](https://infrequently.org/2026/12/contemporary-web-architecture-guidance/){:target="_blank"}
 - [Luke Murphy ran ~1,000 agent runs against design system docs to see where they fail. If you're wiring up an MCP server, check whether your docs are machine-readable first.](https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/){:target="_blank"}
 - [GPUI is the Rust GPU-accelerated UI framework behind the Zed editor. This intro goes from a Hello World window to a clickable counter. Worth a look if you're curious about native UIs beyond Electron.](https://gpui.rs/docs/){:target="_blank"}
+- [MCP and A2A are moving under Linux Foundation governance, with rivals shipping the same interfaces. Worth reading if you're deciding what to build on: agent integration is becoming infrastructure, so expect spec churn.](https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/){:target="_blank"}
 
 ## AI, LLM & Machine Learning<a name="ai"></a>
 - [Qwen4-35B-A3B is an Apache-2.0 multimodal MoE with 1M context and only ~3.8B active parameters. Day-0 support in llama.cpp, vLLM and MLX makes on-device runs worth testing.](https://huggingface.co/blog/qwen4){:target="_blank"}
